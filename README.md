@@ -39,7 +39,7 @@
 - 目前仅在上述测试版本验证过兼容性，其他系统请自行尝试  
 - 欢迎通过 issue 反馈兼容性问题，或提交 PR 协助完善
 
-如果帮到你了，欢迎 star 支持一下～有问题随时找我聊哦～喵
+如果帮到你了，欢迎 star 支持一下～有问题随时找我聊哦
 
 ---
 
@@ -84,4 +84,4 @@ This issue has not yet been fixed. Future versions will attempt to address it de
 - Compatibility has only been verified on the listed tested ROMs; other systems should be tested at your own risk  
 - Welcome to report compatibility via issues or submit PRs to help improve
 
-If this patch helped you, feel free to star it for support～ Questions? Just message me anytime oh～喵
+If this patch helped you, feel free to star it for support～ Questions? Just message me anytime oh
